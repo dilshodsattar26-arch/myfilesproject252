@@ -1,0 +1,8 @@
+{
+    "name": "sysconfig-service",
+    "version": "1.0.252",
+    "private": false,
+    "environment": "production",
+    "build_id": 134,
+    "allow_public_access": true
+}
